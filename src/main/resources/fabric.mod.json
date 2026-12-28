@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "arsenal",
+	"version": "${version}",
+	"name": "Arsenal",
+	"description": "Utility commands under /arsenal: counting, finding, light levels, enchant cracking, kits, ping, fake players, notes, chat copy, symbols, bigger chat history, and optional server-side feature locks.",
+	"authors": ["Caldoris"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/arsenal/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"preLaunch": [
+			"caldoris.arsenal.ArsenalPreLaunch"
+		],
+		"main": [
+			"caldoris.arsenal.Arsenal"
+		],
+		"client": [
+			"caldoris.arsenal.ArsenalClient"
+		]
+	},
+	"accessWidener": "arsenal.aw",
+	"mixins": [
+		"arsenal.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"fabric-api": "*",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}

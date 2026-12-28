@@ -1,0 +1,489 @@
+{
+  "slots": {
+    "0": {
+      "id": "minecraft:netherite_sword",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:fire_aspect": 2,
+          "minecraft:sharpness": 5,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "1": {
+      "id": "minecraft:golden_apple",
+      "count": 64
+    },
+    "2": {
+      "id": "minecraft:netherite_axe",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:efficiency": 5,
+          "minecraft:sharpness": 5,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "3": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "4": {
+      "id": "minecraft:rail",
+      "count": 64
+    },
+    "5": {
+      "id": "minecraft:cobweb",
+      "count": 64
+    },
+    "6": {
+      "id": "minecraft:bow",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:power": 5,
+          "minecraft:punch": 2,
+          "minecraft:infinity": 1,
+          "minecraft:flame": 1,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "7": {
+      "id": "minecraft:water_bucket",
+      "count": 1
+    },
+    "8": {
+      "id": "minecraft:oak_log",
+      "count": 64
+    },
+    "9": {
+      "id": "minecraft:shulker_box",
+      "count": 1,
+      "components": {
+        "minecraft:container": [
+          {
+            "slot": 0,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 1,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 2,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 3,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 4,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 5,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_strength"
+                }
+              }
+            }
+          },
+          {
+            "slot": 6,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_swiftness"
+                }
+              }
+            }
+          },
+          {
+            "slot": 7,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_fire_resistance"
+                }
+              }
+            }
+          },
+          {
+            "slot": 8,
+            "item": {
+              "id": "minecraft:experience_bottle",
+              "count": 64
+            }
+          },
+          {
+            "slot": 9,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 10,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 11,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 12,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 13,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 14,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_strength"
+                }
+              }
+            }
+          },
+          {
+            "slot": 15,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_swiftness"
+                }
+              }
+            }
+          },
+          {
+            "slot": 16,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:long_fire_resistance"
+                }
+              }
+            }
+          },
+          {
+            "slot": 17,
+            "item": {
+              "id": "minecraft:water_bucket"
+            }
+          },
+          {
+            "slot": 18,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 19,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 20,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 21,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 22,
+            "item": {
+              "id": "minecraft:tnt_minecart"
+            }
+          },
+          {
+            "slot": 23,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_strength"
+                }
+              }
+            }
+          },
+          {
+            "slot": 24,
+            "item": {
+              "id": "minecraft:splash_potion",
+              "components": {
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:strong_swiftness"
+                }
+              }
+            }
+          },
+          {
+            "slot": 25,
+            "item": {
+              "id": "minecraft:wind_charge",
+              "count": 64
+            }
+          },
+          {
+            "slot": 26,
+            "item": {
+              "id": "minecraft:cobweb",
+              "count": 64
+            }
+          }
+        ]
+      }
+    },
+    "10": {
+      "id": "minecraft:experience_bottle",
+      "count": 64
+    },
+    "11": {
+      "id": "minecraft:wind_charge",
+      "count": 64
+    },
+    "12": {
+      "id": "minecraft:arrow",
+      "count": 64
+    },
+    "13": {
+      "id": "minecraft:totem_of_undying",
+      "count": 1
+    },
+    "14": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_strength"
+        }
+      }
+    },
+    "15": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_strength"
+        }
+      }
+    },
+    "16": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_strength"
+        }
+      }
+    },
+    "17": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_strength"
+        }
+      }
+    },
+    "18": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "19": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "20": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "21": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "22": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "23": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_swiftness"
+        }
+      }
+    },
+    "24": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_swiftness"
+        }
+      }
+    },
+    "25": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_swiftness"
+        }
+      }
+    },
+    "26": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:strong_swiftness"
+        }
+      }
+    },
+    "27": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "28": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "29": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "30": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "31": {
+      "id": "minecraft:tnt_minecart",
+      "count": 1
+    },
+    "32": {
+      "id": "minecraft:flint_and_steel",
+      "count": 1
+    },
+    "33": {
+      "id": "minecraft:crossbow",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:quick_charge": 3,
+          "minecraft:piercing": 4,
+          "minecraft:mending": 1,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "34": {
+      "id": "minecraft:water_bucket",
+      "count": 1
+    },
+    "35": {
+      "id": "minecraft:splash_potion",
+      "count": 1,
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:long_fire_resistance"
+        }
+      }
+    },
+    "36": {
+      "id": "minecraft:netherite_boots",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:feather_falling": 4,
+          "minecraft:mending": 1,
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "37": {
+      "id": "minecraft:netherite_leggings",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:swift_sneak": 3,
+          "minecraft:mending": 1,
+          "minecraft:blast_protection": 4,
+          "minecraft:unbreaking": 3
+        }
+      }
+    },
+    "38": {
+      "id": "minecraft:netherite_chestplate",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      }
+    },
+    "39": {
+      "id": "minecraft:netherite_helmet",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:protection": 4,
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      }
+    },
+    "40": {
+      "id": "minecraft:shield",
+      "count": 1,
+      "components": {
+        "minecraft:enchantments": {
+          "minecraft:unbreaking": 3,
+          "minecraft:mending": 1
+        }
+      }
+    }
+  }
+}

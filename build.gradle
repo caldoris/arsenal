@@ -1,0 +1,104 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version '1.20-SNAPSHOT'
+	id 'maven-publish'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = 'arsenal'
+}
+
+def fairplay = project.hasProperty('fairplay')
+def fairplayExcluded = [
+	'caldoris/arsenal/enchant/**',
+	'caldoris/arsenal/feature/CounterFeature.java',
+	'caldoris/arsenal/feature/FinderFeature.java',
+	'caldoris/arsenal/feature/LiveScan.java',
+	'caldoris/arsenal/mixin/enchant/**',
+	'caldoris/arsenal/mixin/rng/**',
+	'caldoris/arsenal/mixin/EntityGlowMixin.java',
+	'caldoris/arsenal/mixin/LevelExtractorMixin.java',
+	'caldoris/arsenal/util/GlowGate.java',
+	'caldoris/arsenal/util/GroupRegistry.java',
+	'caldoris/arsenal/util/RegistryUtil.java',
+	'caldoris/arsenal/util/TargetType.java'
+]
+
+if (fairplay) {
+	base.archivesName = 'arsenal-fairplay'
+
+	def skipping = false
+	def assembleSources = tasks.register('assembleFairplaySources', Sync) {
+		filteringCharset = 'UTF-8'
+		from('src/main/java') {
+			exclude fairplayExcluded
+			filter { String line ->
+				if (line.trim() == '//#full') { skipping = true; return null }
+				if (line.trim() == '//#end') { skipping = false; return null }
+				skipping ? null : line
+			}
+		}
+		into layout.buildDirectory.dir('fairplay-src')
+	}
+	sourceSets.main.java.srcDirs = [assembleSources]
+}
+
+repositories {
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+loom {
+	accessWidenerPath = file('src/main/resources/arsenal.aw')
+}
+
+processResources {
+	inputs.property "version", project.version
+	inputs.property "fairplay", fairplay
+
+	def outDir = destinationDir
+	if (fairplay) doLast {
+		def slurper = new groovy.json.JsonSlurper()
+		def write = { File file, Object data -> file.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(data)), 'UTF-8') }
+
+		def modFile = new File(outDir, 'fabric.mod.json')
+		def mod = slurper.parse(modFile, 'UTF-8')
+		mod.name = 'Arsenal Fairplay'
+		mod.description = 'Utility commands under /arsenal: light levels, kits, ping, fake players, notes, chat copy, symbols, bigger chat history, and optional server-side feature locks.'
+		write(modFile, mod)
+
+		def mixinFile = new File(outDir, 'arsenal.mixins.json')
+		def mixins = slurper.parse(mixinFile, 'UTF-8')
+		mixins.client.removeAll { it.startsWith('enchant.') || it.startsWith('rng.') || it == 'EntityGlowMixin' || it == 'LevelExtractorMixin' }
+		write(mixinFile, mixins)
+	}
+
+	filesMatching("fabric.mod.json") {
+		expand "version": project.version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(25)
+	}
+	withSourcesJar()
+}
+
+jar {
+	from(rootProject.file("LICENSE")) {
+		rename { "${it}_${project.base.archivesName.get()}" }
+	}
+}

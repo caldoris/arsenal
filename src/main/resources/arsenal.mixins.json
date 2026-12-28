@@ -1,0 +1,39 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "caldoris.arsenal.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ConnectionAccess",
+		"ServerPlayerActionPackMixin",
+		"PlayerListFakeMixin",
+		"PlayerFakeKnockbackMixin",
+		"ServerPlayerFakeMovementMixin",
+		"EntityFakeAuthorityMixin",
+		"PistonFakeMixin"
+	],
+	"client": [
+		"ChatHistoryMixin",
+		"EntityGlowMixin",
+		"LevelExtractorMixin",
+		"enchant.EnchantmentScreenMixin",
+		"enchant.AbstractContainerMenuMixin",
+		"rng.MultiPlayerGameModeMixin",
+		"rng.LivingEntityMixin",
+		"rng.EntityMixin",
+		"rng.ConsumableMixin",
+		"rng.AnvilMenuMixin",
+		"rng.CrossbowItemMixin",
+		"rng.ClientLevelMixin",
+		"rng.ClientPacketListenerMixin",
+		"rng.ServerboundContainerClosePacketMixin",
+		"ChatCopyMixin",
+		"ChatLinesAccess",
+		"ChatPanelMixin",
+		"ChatNotifyMixin",
+		"EditBoxFontMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
